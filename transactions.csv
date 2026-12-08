@@ -1,0 +1,4 @@
+id,date,type,category,amount,description
+1,2026-12-01,Income,salary,10000.00,montly salary
+2,2026-12-08,Expense,food,2000.00,food expenses
+3,2026-12-08,Expense,travel,1000.00,travel expenses
